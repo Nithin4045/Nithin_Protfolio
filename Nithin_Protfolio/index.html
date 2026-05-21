@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithin kumar E - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon" />
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="./assets/images/Nithin.pic.jpg" alt="Richard hanrick" width="80" style="border-radius: 20%" />
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Richard hanrick">Nithin kumar E</h1>
+
+          <p class="title">Java Full Stack Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:nithinekambaram@gmail.com" class="contact-link">nithinekambaram@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+916302276072" class="contact-link">+91 630 2276 072</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="2000-06-28">Jun 28, 2000</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>
+                Marthahalli, Bangalore, Karnataka, India - 560037
+              </address>
+            </div>
+          </li>
+          <li>
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="logo-docker"></ion-icon>
+              <a href="./resume/Nithin_Ekambaram_Resume.pdf" target="_blank" class="contact-link"
+                style="color: hsl(45, 100%, 71%)">
+                <span>Resume Download</span></a>
+            </button>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="https://github.com/Nithin4045" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/nithin-ekambaram-6397a936b"
+              class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.instagram.com/nithinekambaram/" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I’m a Full Stack Developer with 2 years of experience building scalable and responsive web applications
+            using
+            <q><b>React.js</b></q>,
+            <q><b>Next.js</b></q>,
+            <q><b>JavaScript</b></q>,
+            <q><b>TypeScript</b></q>,
+            <q><b>MSSQL</b></q>, and
+            <q><b>PostgreSQL</b></q>.
+            I specialize in developing modern user interfaces, integrating REST APIs, and optimizing application
+            performance.
+            Passionate about clean code and problem-solving, I’m also exploring
+            <q><b>Generative AI</b></q>,
+            <q><b>Conversational AI</b></q>, and
+            <q><b>LLM Integrations</b></q>
+            to build intelligent and future-ready applications.
+          </p>
+
+          <p>
+            I specialize in building scalable, user-friendly, and visually appealing web applications with modern
+            technologies like
+            <q><b>React.js</b></q>,
+            <q><b>Next.js</b></q>, and
+            <q><b>JavaScript</b></q>.
+            I focus on creating responsive and high-performance applications that deliver seamless user experiences.
+            With experience in frontend and backend development, REST API integration, and database management,
+            I aim to build clean, efficient, and impactful digital solutions. I’m also passionate about exploring
+            <q><b>Generative AI</b></q> and intelligent application development to create future-ready products.
+          </p>
+        </section>
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40" />
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web design</h4>
+
+                <p class="service-item-text">
+                  The most modern and high-quality design made at a
+                  professional level.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40" />
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Frontend development</h4>
+
+                <p class="service-item-text">
+                  High-quality development of sites at the professional level.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40" />
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">React Developr</h4>
+
+                <p class="service-item-text">
+                  Professional development of applications for iOS and
+                  Android.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40" />
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Backend Developer</h4>
+
+                <p class="service-item-text">
+                  Develop and managment of secure data and efficient
+                  server-side logic and <q><b>APIs</b></q> for seamless
+                  front-end integration.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!--
+          - testimonials
+        -->
+
+        <section class="testimonials">
+          <h3 class="h3 testimonials-title">Team-mates</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar />
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>
+                  Dinesh Kalikiri
+                </h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Nithin was leader in project to create a corporate
+                    identity. We were very pleased with the work done. he has
+                    a experience and well mannner in leading team and is very
+                    concerned about the needs of client.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-4.png" alt="Jessica miller" width="60" data-testimonials-avatar />
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>
+                  Vasu Dasari
+                </h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Nithin was leader in project to create a corporate 
+                    demonstrated exceptional leadership in developing a
+                    corporate identity, showcasing his ability to guide teams
+                    effectively and deliver results. His client-focused and as
+                    per project approach and professionalism made the project
+                    a resounding success.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Emily evans" width="60" data-testimonials-avatar />
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>
+                  Jannardhan reddy Gangireddy
+                </h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    I was one of team member in our final project and Nithin
+                    is also our leader and he have good expreance in leading
+                    team and have relavent skill in purshuing in developing
+                    our application
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar />
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>
+                  Fahed D
+                </h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Nithin was leader in project to create a corporate
+                    identity. We were very pleased with the work done. he has
+                    a experience and well mannner in leading team and is very
+                    concerned about the needs of client.
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img />
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="quote icon" />
+            </div>
+
+            <div class="modal-content">
+              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+              <time datetime="2021-06-14">14 June, 2021</time>
+
+              <div data-modal-text>
+                <p>
+                  Richard was hired to create a corporate identity. We were
+                  very pleased with the work done. She has a lot of experience
+                  and is very concerned about the needs of client. Lorem ipsum
+                  dolor sit amet, ullamcous cididt consectetur adipiscing
+                  elit, seds do et eiusmod tempor incididunt ut laborels
+                  dolore magnarels alia.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!--
+          - clients
+        -->
+
+        <section class="clients">
+          <h3 class="h3 clients-title">Clients</h3>
+
+          <ul class="clients-list has-scrollbar">
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/intern1.jpeg" alt="client logo" />
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/intern2.jpeg" alt="client logo" />
+              </a>
+            </li>
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/intern3.jpeg" alt="client logo" />
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                Madanapalle Institute Of Technology and Science college ( B.Tech - 8.7)
+              </h4>
+
+              <span>2021 - 2024</span>
+
+              <p class="timeline-text"></p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                Siddharth Institute Of Enginnering College ( SBTET - 70%)
+              </h4>
+
+              <span>2017- 2020</span>
+
+              <p class="timeline-text">
+                I am grateful to Siddharth Institute Of Enginnering College , one of the best
+                colleges, for fostering my growth through exceptional support,
+                skill-building opportunities, and holistic development in
+                academics and co-curricular activities.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                Rao's High School ( SSC - 8.7)
+              </h4>
+
+              <span>2016- 2017</span>
+
+              <p class="timeline-text">
+                I am grateful to Rao's High School , one of the best
+                colleges, for fostering my growth through exceptional support,
+                skill-building opportunities, and holistic development in
+                academics and co-curricular activities.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                Cyber Security Intern<a
+                  href="https://github.com/Nithin4045/Certificates/blob/main/intern%20_certef_1.pdf"><ion-icon
+                    name="log-out-outline"></ion-icon></a>
+              </h4>
+
+              <span> Dec 23 — Apr 24 </span>
+
+              <p class="timeline-text">
+                As a Cyber Security Intern at The <q><b>Slash Mark</b></q>, I have been involved in developing an Text
+                Encryption Using Cryptographic Algorithms , Keylogger Software and Image Encryption with features
+                like secure Cybersecurity and develop our Cryptography skills.
+              </p>and gain an<h3><b><a
+                    href="https://github.com/Nithin4045/Certificates/blob/main/intern%20_offer_letter_1.pdf"
+                    style="color: wheat;"> Offer letter</a></b></h3>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                JavaScript Developer<a
+                  href="https://github.com/Nithin4045/Certificates/blob/main/intern%20azureskynet.jpg"><ion-icon
+                    name="log-out-outline"></ion-icon></a>
+              </h4>
+
+              <span>July 23 - Aug 23 </span>
+
+              <p class="timeline-text">
+                As a JavaScript Developer at <q><b>Azure Skynet</b></q>, I have been involved in developing an
+                end-to-end banking
+                website using HTML, CSS and JavaScript with features
+                like secure transactions, responsive design, and user-friendly
+                interface.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">
+                  Frontend Develop(<b>React.js</b> , <b>Html5</b> ,
+                  <b>Css3</b> , <b>Javascript</b>)
+                </h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">
+                  Backend Develop( <b>Java </b> , <b>Javascript</b> ,
+                  <b>Springboot</b> , <b>APIs</b> )
+                </h5>
+                <data value="60">60%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 60%"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">
+                  Softwore tools(<b>VS code</b>, <b>Eclipse</b> , <b>Intilij</b>, <b>Mysql</b>)
+                </h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">
+                  Database(<b>MySql</b> , <b>Sql server</b> )
+                </h5>
+                <data value="60">60%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 60%"></div>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <br />
+        <button class="form-btn" type="submit" disabled data-form-btn>
+          <ion-icon name="logo-docker"></ion-icon>
+          <a href="./resume/Nithin's  Resume.pdf" target="_blank" class="contact-link"
+            style="color: hsl(45, 100%, 71%)">
+            <span>Resume Download</span></a>
+        </button>
+      </article>
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+          <ul class="filter-list">
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web design</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Applications</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web development</button>
+            </li>
+          </ul>
+
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>
+                Select category
+              </div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+
+            <ul class="select-list">
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web design</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Applications</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web development</button>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="project-list">
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://github.com/Nithin4045/React-Coffee_Menu-generator">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy" />
+                </figure>
+
+                <h3 class="project-title"><b>React-Coffee-Bar</b></h3>
+
+                <p class="project-category">
+                  <a href="https://github.com/Nithin4045/React-Coffee_Menu-generator"
+                    style="color: wheat; text-decoration: none">React application</a>
+                </p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://github.com/Nithin4045/The_Sparks_foundation-main">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy" />
+                </figure>
+
+                <h3 class="project-title">Banking Webpage</h3>
+
+                <p class="project-category">
+                  <a href="https://github.com/Nithin4045/The_Sparks_foundation-main"
+                    style="color: wheat; text-decoration: none">Bank application</a>
+                </p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web design">
+              <a href=" https://nithin4045.github.io/tic-tac-toi-game/">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy" />
+                </figure>
+
+                <h3 class="project-title">Js Game</h3>
+
+                <p class="project-category">
+                  <a href=" https://nithin4045.github.io/tic-tac-toi-game/"
+                    style="color: wheat; text-decoration: none">Tic-toa-tai</a>
+                </p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="applications">
+              <a href="https://nithin4045.github.io/Gama---Online-Courses-Education/">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy" />
+                </figure>
+
+                <h3 class="project-title">Cirzo's</h3>
+
+                <p class="project-category">
+                  <a href="https://nithin4045.github.io/Gama---Online-Courses-Education/"
+                    style="color: wheat; text-decoration: none">Education application</a>
+                </p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web design">
+              <a href="https://nithin4045.github.io/Protect-Your-Home-from-Fire/">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy" />
+                </figure>
+
+                <h3 class="project-title">Firzo.</h3>
+
+                <p class="project-category">
+                  <a href="https://nithin4045.github.io/Protect-Your-Home-from-Fire/"
+                    style="color: wheat; text-decoration: none">fire application</a>
+                </p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web design">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy" />
+                </figure>
+
+                <h3 class="project-title">Modes</h3>
+
+                <p class="project-category">
+                  <a href="https://github.com/Nithin4045/JavaScript-Exampls"
+                    style="color: wheat; text-decoration: none">Js Example application</a>
+                </p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://github.com/Nithin4045/Responsive-Web-Page-main">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy" />
+                </figure>
+
+                <h3 class="project-title">Colores</h3>
+
+                <p class="project-category">
+                  <a href="https://github.com/Nithin4045/Responsive-Web-Page-main"
+                    style="color: wheat; text-decoration: none">Linear-greadient application</a>
+                </p>
+              </a>
+            </li>
+
+
+          </ul>
+        </section>
+      </article>
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.669275771151!2d77.6719213!3d12.9579968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13b4551d0957%3A0x597894d77e1e4919!2sMarathahalli%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1697982836675!5m2!1sen!2sin"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form action="#" class="form" data-form>
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input />
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" required
+                data-form-input />
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <a href="mailto:nithinekambaram@gmail.com" class="contact-link" style="color: rgb(247, 215, 156)">
+                <span>Send Message</span></a>
+            </button>
+          </form>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
